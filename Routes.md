@@ -1,4 +1,6 @@
-## /sign-up POST
+# POST
+
+### /sign-up POST
 
 ```json
 {
@@ -10,7 +12,7 @@
 }
 ```
 
-## /login POST
+### /login POST
 
 ```json
 {
@@ -19,9 +21,17 @@
 }
 ```
 
-## /logout POST
+### /logout POST
 
 
 ```json
 {}
+```
+
+### /refresh-jwt
+
+```json
+{
+    "session":""
+}
 ```
